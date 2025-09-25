@@ -1,0 +1,7 @@
+crewai>=0.41.0
+crewai-tools>=0.4.0
+numpy>=1.24.0
+matplotlib>=3.6.0
+python-dotenv>=1.0.0
+langchain>=0.1.0
+openai>=1.0.0
